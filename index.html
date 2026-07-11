@@ -1,0 +1,550 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Bali Travels</title>
+
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+      integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB"
+      crossorigin="anonymous"
+    />
+
+    <link rel="stylesheet" href="/style.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Playwrite+ID:wght@100..400&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Archivo+Black&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bpmf+Iansui&display=swap" rel="stylesheet">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Caveat:wght@400..700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
+  </head>
+  <body>
+    <header>
+      <!-- Navigation Bar -->
+      <nav class="navbar navbar-expand-lg bg-body-tertiary">
+        <div class="container-fluid">
+          <a class="navbar-brand" href="#">
+            <img
+              src="/assets/images/plane-departure-solid.png"
+              alt="Plane"
+              width="30"
+              height="24"
+            />
+          </a>
+          <a class="navbar-brand" href="#">JET-2 HOLIDAYS</a>
+          <button
+            class="navbar-toggler"
+            type="button"
+            data-bs-toggle="collapse"
+            data-bs-target="#navbarNav"
+            aria-controls="navbarNav"
+            aria-expanded="false"
+            aria-label="Toggle navigation"
+          >
+            <span class="navbar-toggler-icon"></span>
+          </button>
+          <div class="collapse navbar-collapse" id="navbarNav">
+            <ul class="navbar-nav ms-auto">
+              <li class="nav-item">
+                <a class="nav-link active" aria-current="page" href="#">Home</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="#destinations">Destinations</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="#tours">Tours</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="#contact">Contact Us</a>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero-section">
+      <div class="hero-content">
+        <h1>Planing Trip To Anywhere in The World?</h1>
+        <h2>
+          Explore breathtaking destinations with customized travel packages,<br>
+          affordable prices, and expert travel planning.
+        </h2>
+
+        <div class="hero-buttons">
+          <a href="#destinations" class="btn btn-primary">
+            Explore Destinations
+          </a>
+          <a href="#contact" class="btn btn-secondary"> Get a Free Quote </a>
+        </div>
+      </div>
+    </section>
+
+    <main>
+      <!-- Destinations Section -->
+      <section id="destinations" class="Destinations">
+        <!-- Destinations header -->
+        <div class="section-header">
+          <h2>Most Popular Destination</h2>
+          <p>
+            Explore some of our most loved destinations and find your next
+            unforgettable adventure.
+          </p>
+        </div>
+
+        <!-- Destination Countries -->
+        <div class="row row-cols-1 row-cols-md-3 g-4">
+          <!-- new york, USA -->
+          <div class="col destination-card">
+            <div class="card h-100">
+              <img
+                src="./assets/images/new-york.jpg"
+                class="card-img-top"
+                alt="New-York, USA"
+              />
+              <div class="card-body">
+                <h5 class="card-title">New York, USA</h5>
+                <p class="card-text">
+                  Experience the energy of Times Square, Central Park, Broadway,
+                  and the city's world-famous skyline.
+                </p>
+                <a href="#" class="btn btn-primary">Learn More</a>
+              </div>
+            </div>
+          </div>
+
+          <!-- Paris, France -->
+          <div class="col destination-card">
+            <div class="card h-100">
+              <img
+                src="./assets/images/paris.jpg"
+                class="card-img-top"
+                alt="Paris, France"
+              />
+              <div class="card-body">
+                <h5 class="card-title">Paris, France</h5>
+                <p class="card-text">
+                  Visit iconic landmarks, enjoys world-class cuisine, and
+                  discover the romance of the city of light
+                </p>
+                <a href="#" class="btn btn-primary">Learn More</a>
+              </div>
+            </div>
+          </div>
+
+          <!-- Madrid, Spain -->
+          <div class="col destination-card">
+            <div class="card h-100">
+              <img
+                src="./assets/images/spain.jpg"
+                class="card-img-top"
+                alt="Madrid, Spain"
+              />
+              <div class="card-body">
+                <h5 class="card-title">Madrid, Spain</h5>
+                <p class="card-text">
+                  Experience stunning architecture, rich history, delicious
+                  cuisine, and lively festivals across Spain.
+                </p>
+                <a href="#" class="btn btn-primary">Learn More</a>
+              </div>
+            </div>
+          </div>
+
+          <!-- Seoul, South Korea -->
+          <div class="col destination-card">
+            <div class="card h-100">
+              <img
+                src="./assets/images/south-korea.jpg"
+                class="card-img-top"
+                alt="Seoul, south-korea"
+              />
+              <div class="card-body">
+                <h5 class="card-title">Seoul, South korea</h5>
+                <p class="card-text">
+                  Expolre royal palaces, vibrant shopping districts, delicious
+                  street food, and mordern city life.
+                </p>
+                <a href="#" class="btn btn-primary">Learn More</a>
+              </div>
+            </div>
+          </div>
+
+          <!-- Sydney, Australia -->
+          <div class="col destination-card">
+            <div class="card h-100">
+              <img
+                src="./assets/images/sydney.jpg"
+                class="card-img-top"
+                alt="Sydney, Australia"
+              />
+              <div class="card-body">
+                <h5 class="card-title">Sydney, Australia</h5>
+                <p class="card-text">
+                  Visit the iconic Sydney Opera House, relax on Bondi Beach, and
+                  enjoy breathtaking harbour views.
+                </p>
+                <a href="#" class="btn btn-primary">Learn More</a>
+              </div>
+            </div>
+          </div>
+
+          <!-- Santorini, Greece -->
+          <div class="col destination-card">
+            <div class="card h-100">
+              <img
+                src="./assets/images/greece.jpg"
+                class="card-img-top"
+                alt="Santorini, Greece"
+              />
+              <div class="card-body">
+                <h5 class="card-title">Santorini, Greece</h5>
+                <p class="card-text">
+                  Discover crystal-clear waters, whitewashed villages, ancient
+                  ruins, and unforgettable sunsets.
+                </p>
+                <a href="#" class="btn btn-primary">Learn More</a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Tours Section -->
+      <section id="tours" class="Tours">
+        <div class="section-header">
+          <h2>Popular Tour packages</h2>
+          <p>Choose from our carefully curated travel experiences.</p>
+        </div>
+
+        <div class="accordion" id="accordionExample">
+          <!-- New York, USA Package -->
+          <div class="accordion-item">
+            <h2 class="accordion-header">
+              <button
+                class="accordion-button"
+                type="button"
+                data-bs-toggle="collapse"
+                data-bs-target="#collapseOne"
+                aria-expanded="true"
+                aria-controls="collapseOne"
+              >
+               New York Highlights
+              </button>
+            </h2>
+            <div
+              id="collapseOne"
+              class="accordion-collapse collapse show"
+              data-bs-parent="#accordionExample"
+            >
+              <div class="accordion-body">
+                <p>
+                  Experience Times Square, Central Park, the Statue of Liberty,
+                  Broadway, and the Empire State Building.
+                </p>
+
+                <a href="#" class="btn btn-primary">View Details</a>
+              </div>
+            </div>
+          </div>
+
+          <!-- Paris, France Package -->
+          <div class="accordion-item">
+            <h2 class="accordion-header">
+              <button
+                class="accordion-button collapsed"
+                type="button"
+                data-bs-toggle="collapse"
+                data-bs-target="#collapseTwo"
+                aria-expanded="false"
+                aria-controls="collapseTwo"
+              >
+                Paris Getaway
+              </button>
+            </h2>
+            <div
+              id="collapseTwo"
+              class="accordion-collapse collapse"
+              data-bs-parent="#accordionExample"
+            >
+              <div class="accordion-body">
+                
+                <p>
+                  Discover the romance of the Paris with visits to the Eiffel
+                  Tower, Louvre Museum, Notre-Dame Cathedral, and a scenic
+                  cruise along the River Seine.
+                </p>
+
+                <a href="#" class="btn btn-primary">View Details</a>
+              </div>
+            </div>
+          </div>
+
+          <!-- Madrid, Spain Package -->
+          <div class="accordion-item">
+            <h2 class="accordion-header">
+              <button
+                class="accordion-button collapsed"
+                type="button"
+                data-bs-toggle="collapse"
+                data-bs-target="#collapseThree"
+                aria-expanded="false"
+                aria-controls="collapseThree"
+              >
+                Spain Explorer
+              </button>
+            </h2>
+            <div
+              id="collapseThree"
+              class="accordion-collapse collapse"
+              data-bs-parent="#accordionExample"
+            >
+              <div class="accordion-body">
+                
+                <p>
+                  Visit Madrid, Barcelona, and Sevilla while enjoying Spain's
+                  rich culture, food, and historic landmarks.
+                </p>
+
+                <a href="#" class="btn btn-primary">View Details</a>
+              </div>
+            </div>
+          </div>
+
+          <!-- Seoul, South Korea Package -->
+          <div class="accordion-item">
+            <h2 class="accordion-header">
+              <button
+                class="accordion-button collapsed"
+                type="button"
+                data-bs-toggle="collapse"
+                data-bs-target="#collapseFour"
+                aria-expanded="false"
+                aria-controls="collapseFour"
+              >
+                Seoul Experience
+              </button>
+            </h2>
+            <div
+              id="collapseFour"
+              class="accordion-collapse collapse"
+              data-bs-parent="#accordionExample"
+            >
+              <div class="accordion-body">
+                
+                <p>
+                  Visit Gyeongbokgung Palace, Myeongdong, Bukchon Hanok Village,
+                  and enjoy authentic Korean cuisine.
+                </p>
+
+                <a href="#" class="btn btn-primary">View Details</a>
+              </div>
+            </div>
+          </div>
+
+          <!-- Sydney, Australia Package -->
+          <div class="accordion-item">
+            <h2 class="accordion-header">
+              <button
+                class="accordion-button collapsed"
+                type="button"
+                data-bs-toggle="collapse"
+                data-bs-target="#collapseFive"
+                aria-expanded="false"
+                aria-controls="collapseFive"
+              >
+                Sydney Adventure
+              </button>
+            </h2>
+            <div
+              id="collapseFive"
+              class="accordion-collapse collapse"
+              data-bs-parent="#accordionExample"
+            >
+              <div class="accordion-body">
+                
+                <p>
+                  Explore the Sydney Opera House, Harbour Bridge, Bondi Beach,
+                  and nearby Blue Mountains.
+                </p>
+
+                <a href="#" class="btn btn-primary">View Details</a>
+              </div>
+            </div>
+          </div>
+
+          <!-- Santorini, Greece Package -->
+          <div class="accordion-item">
+            <h2 class="accordion-header">
+              <button
+                class="accordion-button collapsed"
+                type="button"
+                data-bs-toggle="collapse"
+                data-bs-target="#collapseSix"
+                aria-expanded="false"
+                aria-controls="collapseSix"
+              >
+                Greece Escape
+              </button>
+            </h2>
+            <div
+              id="collapseSix"
+              class="accordion-collapse collapse"
+              data-bs-parent="#accordionExample"
+            >
+              <div class="accordion-body">
+                
+                <p>
+                  Discover Athens, Santorini, and Mykonos with guided tours ,
+                  island cruises, and local cuisine.
+                </p>
+
+                <a href="#" class="btn btn-primary">View Details</a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Contact Us Section -->
+      <section id="contact" class="contact-info">
+        <div class="section-header">
+          <h2>Contact Us</h2>
+          <p>
+            Have questions or need help planning your next trip? Send us a
+            message and we'll get back to you soon.
+          </p>
+        </div>
+
+        <div class="row justify-content-center">
+          <div class="col-lg-8">
+            <form>
+              <!-- Name -->
+              <div class="mb-3">
+                <label for="name" class="form-label"> Full Name </label>
+                <input
+                  type="text"
+                  class="form-control"
+                  id="name"
+                  placeholder="Enter your full name"
+                  required
+                />
+              </div>
+
+              <!-- Email -->
+              <div class="mb-3">
+                <label for="email" class="form-label"> Email Address </label>
+                <input
+                  type="email"
+                  class="form-control"
+                  id="email"
+                  placeholder="Enter your email address"
+                  required
+                />
+              </div>
+
+              <!-- Destination -->
+              <div class="mb-3">
+                <label for="destination" class="form-label">
+                  Destination of Interest
+                </label>
+                <select class="form-select" id="destination" required>
+                  <option selected disabled>Select a destination</option>
+                  <option>Spain</option>
+                  <option>Paris, France</option>
+                  <option>Sydney, Australia</option>
+                  <option>Greece</option>
+                  <option>Seoul, South Korea</option>
+                  <option>New York, USA</option>
+                </select>
+              </div>
+
+              <!-- Message -->
+              <div class="mb-3">
+                <label for="message" class="form-label"> Message </label>
+                <textarea
+                  class="form-control"
+                  id="message"
+                  rows="5"
+                  placeholder="Tell us about your travel plans or ask a question..."
+                  required
+                ></textarea>
+              </div>
+
+              <!-- Submit Button -->
+              <div class="text-center">
+                <button type="submit" class="btn btn-primary btn-lg">
+                  Send Message
+                </button>
+              </div>
+            </form>
+          </div>
+        </div>
+      </section>
+    </main>
+
+
+    <!-- Footer section -->
+    <footer>
+      <hr>
+      <div class="copyright">
+        <div class="row align-items-center">
+
+            <!-- Copyright -->
+            <div class="col-md-6 text-center text-md-start mb-3 mb-md-0">
+                <p class="mb-0">
+                    &copy; 2026 Jet2Holidays Travel Agency. All Rights Reserved.
+                </p>
+            </div>
+
+            <!-- Social Media Icons -->
+            <div class="col-md-6 text-center text-md-end">
+
+                <a href="#" class="text-black fs-4 me-3">
+                    <i class="bi bi-facebook"></i>
+                </a>
+
+                <a href="#" class="text-black fs-4 me-3">
+                    <i class="bi bi-instagram"></i>
+                </a>
+
+                <a href="#" class="text-black fs-4 me-3">
+                    <i class="bi bi-twitter-x"></i>
+                </a>
+
+                <a href="#" class="text-black fs-4 me-3">
+                    <i class="bi bi-linkedin"></i>
+                </a>
+
+                <a href="#" class="text-black fs-4 me-3">
+                    <i class="bi bi-youtube"></i>
+                </a>
+
+            </div>
+      </div>
+    </footer>
+
+    <script
+      src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+      integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+      crossorigin="anonymous"
+    ></script>
+  </body>
+</html>

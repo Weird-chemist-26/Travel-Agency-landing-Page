@@ -1,0 +1,241 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+/* Navigation Bar Styling */
+
+.navbar {
+    padding: 20px 20px;
+}
+.container-fluid {
+    font-family: "Bpmf Iansui", cursive;
+
+    .navbar-brand {
+        font-family: 'Archivo Black';
+        font-weight: 400;
+
+    }
+
+    .nav-item {
+        font-weight: 600;
+        font-size: 18px
+    }
+}
+
+/* Hero Section Styling */
+.hero-section {
+    background-image:  linear-gradient(rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.6)), url(/assets/images/beautiful-aerial-view-beach.jpg);  
+    min-height: 100vh;
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+}
+
+.hero-content {
+    color: white;
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+    padding: 20px;
+    
+    h1 {
+        font-family: "Caveat", cursive;
+        font-size: 80px;
+        font-weight: 800;
+    }
+
+    h2 {
+        font-family: "Bpmf Iansui", cursive;
+        font-size: 27px;
+        font-weight: 100;
+        padding: 0 50px;
+        margin-bottom: 50px;
+    }
+
+    .hero-buttons {
+        padding: 30px;
+        display: flex;
+        gap: 20px;
+        
+
+        a {
+            padding: 16px;
+            font-family: "Bpmf Iansui", cursive;
+            border-radius: 30px;
+        }
+    }
+}
+
+
+main {
+    padding: 110px 20px;
+
+}
+
+
+/* Destinations section Styling */
+
+/* Destinations Header */
+.Destinations {
+    padding: 20px 20px;
+    margin-bottom: 80px;
+
+    .section-header {
+        text-align: center;
+        padding: 50px 20px;
+
+        h2 {
+            font-family: "Caveat", cursive;
+            text-align: center;
+            font-size: 60px;
+            font-weight: 600;
+        }
+
+        p {
+            font-family: "Bpmf Iansui", cursive;
+            font-weight: 800;
+        }
+    }
+}
+
+/* Destination Countries */
+.destination-card .card {
+    border: none;
+    border-radius: 15px;
+    overflow: hidden;
+    transition: all 0.3s ease;
+    cursor: pointer;
+}
+
+/* Image Styling */
+.destination-card .card img {
+    height: 250px;
+    object-fit: cover;
+    transition: opacity 0.3s ease, transform 0.3s ease;
+}
+
+/* Card Hover Effect */
+.destination-card .card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 15px 30px rgba(0, 0, 0, 0.2);
+}
+
+/* Image Transparency on Hover */
+.destination-card .card:hover img {
+    opacity: 0.8;
+    transform: scale(1.05);
+}
+
+/* Destination Card Text Styling */
+.destination-card .card-body {
+    font-family: "Bpmf Iansui", cursive;
+    
+    .card-title {
+        font-weight: 700;
+    }
+}
+
+
+/* Tours Section Styling */
+
+/* Tours Section Header */
+.Tours {
+    margin-bottom: 80px;
+    padding: 20px 20px;
+
+    .section-header {
+        text-align: center;
+        padding: 50px 20px;
+
+        h2 {
+            font-family: "Caveat", cursive;
+            font-size: 60px;
+            font-weight: 600;
+        }
+
+        p {
+            font-family: "Bpmf Iansui", cursive;
+            font-weight: 800;
+        }
+    }
+}
+
+/* Tours Accordion Styling */
+.accordion-header .accordion-button {
+    font-family: "Bpmf Iansui", cursive;
+    font-size: 20px;
+    font-weight: 600;
+}
+.accordion-body {
+    font-family: "Bpmf Iansui", cursive;
+    font-weight: 400;
+}
+
+
+/* Contact Us Section Styling */
+
+/* Contact Us header */
+.contact-info {
+    margin-bottom: 80px;
+    padding: 20px 20px;
+
+    .section-header {
+        text-align: center;
+        padding: 50px 20px;
+
+        h2 {
+            font-family: "Caveat", cursive;
+            font-size: 60px;
+            font-weight: 600;
+        }
+
+        p {
+            font-family: "Bpmf Iansui", cursive;
+            font-weight: 800;
+        }
+    }
+}
+
+form {
+    font-family: "Bpmf Iansui", cursive;
+
+    .form-label {
+        font-weight: 600;
+    }
+}
+.text-center .btn-lg {
+    font-family: "Bpmf Iansui", cursive;
+}
+
+
+/* Footer Section Styling */
+hr {
+    border: 1px solid black;
+    margin: 20px 40px;
+}
+
+footer {
+    padding: 28px;
+
+    p {
+        font-family: "Bpmf Iansui", cursive;
+        font-weight: 700;
+    }
+
+    a {
+        text-decoration: none;
+    }
+}
